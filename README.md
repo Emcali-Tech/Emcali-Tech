@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner-portal.svg" alt="EMCALI Tech" width="100%"/>
+<img src="assets/banner-portal-v2.svg" alt="EMCALI Tech" width="100%"/>
 
 <br/>
 
